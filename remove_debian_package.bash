@@ -33,6 +33,15 @@ help() {
     echo "  -p    name of debian package" >&2
 }
 
+# Function to extract <codename> from package file name
+# I specify the epm -m switch to be <codename>-<arch> which is placed at the end of the package filename
+get_codename() {
+    pkg=`basename $1 .deb`
+    $AWK -F'-' '{ print $(NF-1) }' <<EOF
+    $pkg
+EOF
+}
+
 # Initialize variables
 DEB=""
 DIST="trixie"

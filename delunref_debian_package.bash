@@ -1,7 +1,7 @@
-s#! /bin/bash
+#! /bin/bash
 ################################################################################
 #
-#   Remove a Debian package from RPiRepo repository using reprepro
+#   Clean up unreferenced packages from RPiRepo repository using reprepro
 #
 #   16 February, 2026 - E M Thornber
 #   Created from add_debian_package.bash
